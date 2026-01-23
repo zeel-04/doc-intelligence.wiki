@@ -1,6 +1,3 @@
-- Pre-commit hook
-  - Automatic lint and test cases and coverage
-- publish package
 - two step process where `include_line_numbers=False`
 - Retry mechanisms
 - Support Ollama
