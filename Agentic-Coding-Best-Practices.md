@@ -11,3 +11,5 @@ https://www.reddit.com/r/ClaudeAI/comments/1pu51t7/the_best_mcp_servers_that_act
 PostgreSQL MCP Server
 
 Figma MCP Server
+
+https://github.com/microsoft/playwright-mcp
