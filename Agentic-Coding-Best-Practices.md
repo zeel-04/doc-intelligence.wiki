@@ -13,3 +13,5 @@ PostgreSQL MCP Server
 Figma MCP Server
 
 https://github.com/microsoft/playwright-mcp
+
+https://roadmap.sh/software-design-architecture
